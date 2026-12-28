@@ -66,3 +66,19 @@ go build -o aoc cmd/cli.go
 ```sh
 go test aoc
 ```
+
+## 2026
+
+Keep going with GO
+
+#### See answers
+
+```sh
+go run .
+```
+
+#### Run tests
+
+```sh
+go test
+```
