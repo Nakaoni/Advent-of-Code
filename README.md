@@ -2,6 +2,9 @@
 
 Repository containing the history of Advent of Code journey
 
+> [!Note]
+> https://adventofcode.com/
+
 ## 2024
 
 The goal is to get familiar with Java. <br>
@@ -65,4 +68,20 @@ go build -o aoc cmd/cli.go
 
 ```sh
 go test aoc
+```
+
+## 2026
+
+Keep going with GO
+
+#### See answers
+
+```sh
+go run .
+```
+
+#### Run tests
+
+```sh
+go test
 ```
