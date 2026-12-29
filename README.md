@@ -2,6 +2,9 @@
 
 Repository containing the history of Advent of Code journey
 
+> [!Note]
+> https://adventofcode.com/
+
 ## 2024
 
 The goal is to get familiar with Java. <br>
